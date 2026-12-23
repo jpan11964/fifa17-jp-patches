@@ -1,0 +1,25 @@
+{
+  "patches": [
+    {
+      "id": "original-spanish-menu",
+      "version": 1,
+      "name_th": "Original Spanish Menu",
+      "name_en": "Original Spanish Menu",
+      "desc_th": "เมนูภาษาสเปนเดิมของเกม สำหรับเกม PT-BR · ตั้งค่าภาษาในแอปก่อนใช้งาน: ตั้งค่า > เกม > ภาษาในเกม > Español",
+      "desc_en": "The game's original Spanish menus, for the PT-BR game · Set the language in the app before playing: Settings > Game > Game language > Español",
+      "desc_es": "Menús originales del juego en español, para el juego PT-BR · Antes de jugar, elige el idioma en la app: Ajustes > Juego > Idioma del juego > Español",
+      "desc_pt": "Menus originais do jogo em espanhol, para o jogo PT-BR · Antes de jogar, escolha o idioma no app: Configurações > Jogo > Idioma do jogo > Español",
+      "desc_id": "Menu bahasa Spanyol asli dari game, untuk game PT-BR · Atur bahasa di aplikasi sebelum bermain: Pengaturan > Game > Bahasa game > Español",
+      "desc_vi": "Menu tiếng Tây Ban Nha gốc của game, cho game PT-BR · Chọn ngôn ngữ trong ứng dụng trước khi chơi: Cài đặt > Game > Ngôn ngữ game > Español",
+      "desc_fr": "Menus espagnols d'origine du jeu, pour le jeu PT-BR · Avant de jouer, choisissez la langue dans l'appli : Réglages > Jeu > Langue du jeu > Español",
+      "desc_tr": "Oyunun özgün İspanyolca menüleri, PT-BR oyunu için · Oynamadan önce uygulamada dili seçin: Ayarlar > Oyun > Oyun dili > Español",
+      "desc_ru": "Оригинальные испанские меню игры, для версии PT-BR · Перед игрой выберите язык в приложении: Настройки > Игра > Язык игры > Español",
+      "desc_ar": "قوائم اللعبة الأصلية بالإسبانية، لنسخة PT-BR · اختر اللغة في التطبيق قبل اللعب: الإعدادات > اللعبة > لغة اللعبة > Español",
+      "file": "Original-Spanish-Menu.zip",
+      "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/patches-v1/Original-Spanish-Menu.zip",
+      "size": 2485523,
+      "unpacked": 3363750,
+      "sha256": "b078f3ba6bfbec439c52794bd0910ba40c4b44bcf09d70f6e6a4a9e434fa8441"
+    }
+  ]
+}
