@@ -1,6 +1,48 @@
 {
   "patches": [
     {
+      "id": "gjr-fc26",
+      "version": 1,
+      "name_th": "EA FC 26 - GJR Patch",
+      "name_en": "EA FC 26 - GJR Patch",
+      "desc_th": "ทีม นักเตะ ชุดแข่ง และสนามของ EA FC 26 · โดย GJR (มิ.ย. 2026)",
+      "desc_en": "EA FC 26 teams, players, kits and stadiums · by GJR (June 2026)",
+      "desc_es": "Equipos, jugadores, uniformes y estadios de EA FC 26 · por GJR (junio de 2026)",
+      "desc_pt": "Times, jogadores, uniformes e estádios do EA FC 26 · por GJR (junho de 2026)",
+      "desc_id": "Tim, pemain, seragam, dan stadion EA FC 26 · oleh GJR (Juni 2026)",
+      "desc_vi": "Đội bóng, cầu thủ, áo đấu và sân EA FC 26 · bởi GJR (tháng 6/2026)",
+      "desc_fr": "Équipes, joueurs, maillots et stades d'EA FC 26 · par GJR (juin 2026)",
+      "desc_tr": "EA FC 26 takımları, oyuncuları, formaları ve stadyumları · GJR (Haziran 2026)",
+      "desc_ru": "Команды, игроки, формы и стадионы EA FC 26 · автор GJR (июнь 2026)",
+      "desc_ar": "فرق ولاعبو وأطقم وملاعب EA FC 26 · من GJR (يونيو 2026)",
+      "file": "GJR-FC26.zip",
+      "size": 7258825798,
+      "unpacked": 10094339368,
+      "sha256": "324a269f43c5fa21dcce4ad4b24f4908196ebbaa2c024dab5da8e1856b4e3ab7",
+      "parts_trimmed": [
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-fc26-v1/GJR-FC26.zip.001",
+          "size": 1992294400,
+          "sha256": "fe0f8fbc2b27ebc9ef3f6610274bb02576386a4424528137de7c6843ef92a0f4"
+        },
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-fc26-v1/GJR-FC26.zip.002",
+          "size": 1992294400,
+          "sha256": "ccaaa620a25bda005920e26145656d960eb800f9c89848be67f23fa38d8210b3"
+        },
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-fc26-v1/GJR-FC26.zip.003",
+          "size": 1992294400,
+          "sha256": "6b0424f621a8e3243337ac542c7d5582099728bf8237bbf9555967bc8edfa228"
+        },
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-fc26-v1/GJR-FC26.zip.004",
+          "size": 1281942598,
+          "sha256": "a5b6a2bbc954282b1e82b2b0c1fcc0c361a65c63e9b17441ed51daaf3ea9234f"
+        }
+      ]
+    },
+    {
       "id": "original-spanish-menu",
       "version": 1,
       "name_th": "Original Spanish Menu",
