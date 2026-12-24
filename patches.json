@@ -89,6 +89,80 @@
             }
           ]
         }
+      ],
+      "version_name": "v1"
+    },
+    {
+      "id": "thai-menu",
+      "version": 1,
+      "name_th": "ภาษา: ไทย",
+      "name_en": "Language: Thai",
+      "name_es": "Idioma: tailandés",
+      "name_pt": "Idioma: tailandês",
+      "name_id": "Bahasa: Thai",
+      "name_vi": "Ngôn ngữ: tiếng Thái",
+      "name_fr": "Langue : thaï",
+      "name_tr": "Dil: Tayca",
+      "name_ru": "Язык: тайский",
+      "name_ar": "اللغة: التايلاندية",
+      "desc_th": "เมนูภาษาไทย ใช้เมื่อไม่ได้เปิดแพตช์ FC 26",
+      "desc_en": "Thai menus, for playing without the FC 26 patch",
+      "desc_es": "Menús en tailandés, para jugar sin el parche FC 26",
+      "desc_pt": "Menus em tailandês, para jogar sem o patch FC 26",
+      "desc_id": "Menu bahasa Thai, untuk bermain tanpa patch FC 26",
+      "desc_vi": "Menu tiếng Thái, dùng khi không bật bản vá FC 26",
+      "desc_fr": "Menus en thaï, pour jouer sans le patch FC 26",
+      "desc_tr": "Tayca menüler, FC 26 yaması kapalıyken",
+      "desc_ru": "Меню на тайском, для игры без патча FC 26",
+      "desc_ar": "قوائم بالتايلاندية، للعب بدون باتش FC 26",
+      "language": "th",
+      "file": "Thai-Menu.zip",
+      "size": 3818874,
+      "unpacked": 6422742,
+      "sha256": "89f97572d7a3e981bf6f5474f51c3e301ee180d3f8de30f025fcd3d98318c865",
+      "parts_trimmed": [
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/thai-menu-v1/Thai-Menu.zip",
+          "size": 3818874,
+          "sha256": "89f97572d7a3e981bf6f5474f51c3e301ee180d3f8de30f025fcd3d98318c865"
+        }
+      ]
+    },
+    {
+      "id": "thai-menu-fc26-gjr",
+      "version": 1,
+      "name_th": "ภาษา: ไทย สำหรับแพตช์ FC 26 - By GJR",
+      "name_en": "Language: Thai for the FC 26 patch - By GJR",
+      "name_es": "Idioma: tailandés para el parche FC 26 - By GJR",
+      "name_pt": "Idioma: tailandês para o patch FC 26 - By GJR",
+      "name_id": "Bahasa: Thai untuk patch FC 26 - By GJR",
+      "name_vi": "Ngôn ngữ: tiếng Thái cho bản vá FC 26 - By GJR",
+      "name_fr": "Langue : thaï pour le patch FC 26 - By GJR",
+      "name_tr": "Dil: FC 26 yaması için Tayca - By GJR",
+      "name_ru": "Язык: тайский для патча FC 26 - By GJR",
+      "name_ar": "اللغة: التايلاندية لباتش FC 26 - By GJR",
+      "desc_th": "เมนูภาษาไทย ใช้คู่กับแพตช์ EA FC 26 - GJR Patch",
+      "desc_en": "Thai menus, used together with the EA FC 26 - GJR Patch",
+      "desc_es": "Menús en tailandés, para usar junto con EA FC 26 - GJR Patch",
+      "desc_pt": "Menus em tailandês, para usar junto com o EA FC 26 - GJR Patch",
+      "desc_id": "Menu bahasa Thai, dipakai bersama EA FC 26 - GJR Patch",
+      "desc_vi": "Menu tiếng Thái, dùng cùng EA FC 26 - GJR Patch",
+      "desc_fr": "Menus en thaï, à utiliser avec EA FC 26 - GJR Patch",
+      "desc_tr": "Tayca menüler, EA FC 26 - GJR Patch ile birlikte",
+      "desc_ru": "Меню на тайском, вместе с EA FC 26 - GJR Patch",
+      "desc_ar": "قوائم بالتايلاندية، تُستخدم مع EA FC 26 - GJR Patch",
+      "language": "th",
+      "with": "gjr-fc26",
+      "file": "Thai-Menu-FC26-GJR.zip",
+      "size": 3374106,
+      "unpacked": 4874191,
+      "sha256": "c4ce503c164ba0b306b6114a3c62371d58bf3b9ab6e8975171a0ade14f183cf9",
+      "parts_trimmed": [
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/thai-menu-v1/Thai-Menu-FC26-GJR.zip",
+          "size": 3374106,
+          "sha256": "c4ce503c164ba0b306b6114a3c62371d58bf3b9ab6e8975171a0ade14f183cf9"
+        }
       ]
     },
     {
