@@ -2,10 +2,12 @@
   "patches": [
     {
       "id": "gjr-fc26",
-      "version": 1,
+      "version": 2,
       "name_th": "EA FC 26 - GJR Patch - Tokyogamergh",
       "name_en": "EA FC 26 - GJR Patch - Tokyogamergh",
-      "aka": ["EA FC 26 - GJR Patch"],
+      "aka": [
+        "EA FC 26 - GJR Patch"
+      ],
       "desc_th": "แพตช์นักเตะ 25/26 ทีม ชุดแข่งและสนาม และ UI จาก EA FC 26 โดย GJR",
       "desc_en": "25/26 players patch: teams, kits, stadiums and UI from EA FC 26, by GJR",
       "desc_es": "Parche de jugadores 25/26: equipos, uniformes, estadios e interfaz de EA FC 26, por GJR",
@@ -17,9 +19,9 @@
       "desc_ru": "Патч игроков 25/26: команды, формы, стадионы и интерфейс из EA FC 26, автор GJR",
       "desc_ar": "باتش لاعبي 25/26: الفرق والأطقم والملاعب والواجهة من EA FC 26، من GJR",
       "file": "GJR-FC26.zip",
-      "size": 7258825798,
-      "unpacked": 10094339368,
-      "sha256": "324a269f43c5fa21dcce4ad4b24f4908196ebbaa2c024dab5da8e1856b4e3ab7",
+      "size": 7274794980,
+      "unpacked": 10100848109,
+      "sha256": "0dc80b94db7f41fca4f9d55d89d037e808bd88b88d74893c5bd3bbe823225af6",
       "parts_trimmed": [
         {
           "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-fc26-v1/GJR-FC26.zip.001",
@@ -40,6 +42,52 @@
           "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-fc26-v1/GJR-FC26.zip.004",
           "size": 1281942598,
           "sha256": "a5b6a2bbc954282b1e82b2b0c1fcc0c361a65c63e9b17441ed51daaf3ea9234f"
+        },
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-fc26-v1/GJR-FC26.zip.005",
+          "size": 15969182,
+          "sha256": "67d37a7a422b9adf730802f148c9dc7171da5247e1283a3a2e67a6d3ee005fcf"
+        }
+      ],
+      "changes_th": "แก้เกมเด้งเมื่อเลือกเชลซี และชื่อทีมกับลีกที่หายไป",
+      "changes_en": "Fixes the crash when picking Chelsea and the missing team and league names",
+      "changes_es": "Corrige el cierre al elegir el Chelsea y los nombres de equipos y ligas que faltaban",
+      "changes_pt": "Corrige o travamento ao escolher o Chelsea e os nomes de times e ligas que faltavam",
+      "changes_id": "Memperbaiki crash saat memilih Chelsea dan nama tim serta liga yang hilang",
+      "changes_vi": "Sửa lỗi văng khi chọn Chelsea và tên đội, giải đấu bị thiếu",
+      "changes_fr": "Corrige le plantage au choix de Chelsea et les noms d’équipes et de ligues manquants",
+      "changes_tr": "Chelsea seçilince çökme ve eksik takım ve lig adları düzeltildi",
+      "changes_ru": "Исправлены вылет при выборе «Челси» и пропавшие названия команд и лиг",
+      "changes_ar": "إصلاح انهيار اللعبة عند اختيار تشيلسي وأسماء الفرق والدوريات المفقودة",
+      "updates": [
+        {
+          "from": 1,
+          "file": "GJR-FC26-update2.zip",
+          "size": 7439578,
+          "unpacked": 10504513,
+          "sha256": "fdd7ed9b9c5d3d9e4e65d6d1997e2d4d21b8709d7a0017c38626319e829c3fe9",
+          "base": [
+            {
+              "p": "data/db/fifa_ng_db.db",
+              "s": 3995772
+            },
+            {
+              "p": "jpgames-game-files.txt",
+              "s": 425920
+            },
+            {
+              "p": "data/db/fifa_ng_db-meta.xml",
+              "s": 328164
+            }
+          ],
+          "delete": [],
+          "parts_trimmed": [
+            {
+              "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-fc26-v1/GJR-FC26-update2.zip",
+              "size": 7439578,
+              "sha256": "fdd7ed9b9c5d3d9e4e65d6d1997e2d4d21b8709d7a0017c38626319e829c3fe9"
+            }
+          ]
         }
       ]
     },
