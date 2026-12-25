@@ -94,7 +94,7 @@
     },
     {
       "id": "thai-menu",
-      "version": 2,
+      "version": 3,
       "name_th": "ภาษา: ไทย",
       "name_en": "Language: Thai",
       "name_es": "Idioma: tailandés",
@@ -117,14 +117,14 @@
       "desc_ar": "قوائم بالتايلاندية، للعب بدون باتش FC 26",
       "language": "th",
       "file": "Thai-Menu.zip",
-      "size": 3815559,
-      "unpacked": 6422075,
-      "sha256": "e99667108198781c0eb372be21886ebfb2d92a8eb0f79a2938b70e92bde72b18",
+      "size": 3832286,
+      "unpacked": 6259091,
+      "sha256": "d5c748db83430be008c0e296c05bf6cd2e463bf4519caaa154e861eb6ad6b095",
       "parts_trimmed": [
         {
-          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/thai-menu-v2/Thai-Menu.zip",
-          "size": 3815559,
-          "sha256": "e99667108198781c0eb372be21886ebfb2d92a8eb0f79a2938b70e92bde72b18"
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/thai-menu-v3/Thai-Menu.zip",
+          "size": 3832286,
+          "sha256": "d5c748db83430be008c0e296c05bf6cd2e463bf4519caaa154e861eb6ad6b095"
         }
       ],
       "group": "thai-menu",
@@ -158,20 +158,20 @@
       "variant_ar": "للعبة الأصلية",
       "group_name_ar": "اللغة: التايلاندية",
       "group_desc_ar": "قوائم بالتايلاندية",
-      "changes_th": "แก้ตัวอักษรไทยที่ขึ้นเป็นขีด · แก้ชื่อทีมและตัวย่อทีมชาติที่ผิด แปลป้ายในหน้าสร้างนักเตะเพิ่ม",
-      "changes_en": "Fixes Thai letters shown as lines · Fixes wrong team names and national team codes; more Create Player labels in Thai",
-      "changes_es": "Corrige las letras tailandesas que salían como rayas · Corrige nombres de equipos y siglas de selecciones; más textos de Crear jugador en tailandés",
-      "changes_pt": "Corrige as letras tailandesas que apareciam como traços · Corrige nomes de times e siglas de seleções; mais textos de Criar jogador em tailandês",
-      "changes_id": "Memperbaiki huruf Thai yang tampil sebagai garis · Memperbaiki nama tim dan singkatan tim nasional yang salah; lebih banyak label Buat Pemain dalam bahasa Thai",
-      "changes_vi": "Sửa chữ Thái hiện thành gạch ngang · Sửa tên đội và mã đội tuyển bị sai; thêm nhãn tiếng Thái ở phần Tạo cầu thủ",
-      "changes_fr": "Corrige les lettres thaïes affichées en tirets · Corrige des noms d’équipes et des sigles de sélections ; plus de textes de Créer un joueur en thaï",
-      "changes_tr": "Çizgi olarak görünen Tayca harfler düzeltildi · Yanlış takım adları ve milli takım kısaltmaları düzeltildi; Oyuncu Oluştur’da daha çok Tayca etiket",
-      "changes_ru": "Исправлены тайские буквы, показанные чёрточками · Исправлены неверные названия команд и коды сборных; больше надписей на тайском в создании игрока",
-      "changes_ar": "إصلاح ظهور الحروف التايلاندية كخطوط · إصلاح أسماء فرق ورموز منتخبات خاطئة، والمزيد من النصوص التايلاندية في إنشاء لاعب"
+      "changes_th": "แก้เกมเด้งตอนเปิดกล่องข้อความและค้างตอนเริ่มโหมดอาชีพ · ชื่อประเทศ ลีก ทีม เป็นภาษาอังกฤษ · เซฟอาชีพที่ใช้ชื่อผู้จัดการไทยเริ่มต้นต้องเริ่มใหม่",
+      "changes_en": "Fixes the crash on opening the career inbox and the hang at career start · Country, league and team names are in English · A career saved with the default Thai manager name must be started again",
+      "changes_es": "Corrige el cierre al abrir la bandeja de la carrera y el bloqueo al empezarla · Nombres de países, ligas y equipos en inglés · Una carrera guardada con el nombre de mánager tailandés por defecto debe empezarse de nuevo",
+      "changes_pt": "Corrige o fechamento ao abrir a caixa de mensagens da carreira e o travamento no início · Nomes de países, ligas e times em inglês · Uma carreira salva com o nome padrão tailandês do técnico precisa ser recomeçada",
+      "changes_id": "Memperbaiki game tertutup saat membuka kotak pesan karier dan macet di awal karier · Nama negara, liga, dan tim dalam bahasa Inggris · Karier yang disimpan dengan nama manajer Thai bawaan harus dimulai lagi",
+      "changes_vi": "Sửa lỗi văng khi mở hộp thư sự nghiệp và treo khi bắt đầu sự nghiệp · Tên quốc gia, giải đấu, đội bằng tiếng Anh · Sự nghiệp đã lưu với tên HLV tiếng Thái mặc định phải làm lại từ đầu",
+      "changes_fr": "Corrige le plantage à l’ouverture de la messagerie de carrière et le blocage au début · Noms des pays, ligues et équipes en anglais · Une carrière enregistrée avec le nom d’entraîneur thaï par défaut doit être recommencée",
+      "changes_tr": "Kariyer gelen kutusu açılınca çökme ve kariyer başında donma düzeltildi · Ülke, lig ve takım adları İngilizce · Varsayılan Tayca menajer adıyla kaydedilen kariyer yeniden başlatılmalı",
+      "changes_ru": "Исправлены вылет при открытии почты карьеры и зависание в начале карьеры · Названия стран, лиг и команд на английском · Карьеру, сохранённую с тайским именем тренера по умолчанию, нужно начать заново",
+      "changes_ar": "إصلاح تعطّل اللعبة عند فتح بريد المسيرة وتجمّدها عند بدئها · أسماء الدول والدوريات والفرق بالإنجليزية · يجب بدء المسيرة المحفوظة باسم المدرب التايلاندي الافتراضي من جديد"
     },
     {
       "id": "thai-menu-fc26-gjr",
-      "version": 2,
+      "version": 3,
       "name_th": "ภาษา: ไทย สำหรับแพตช์ FC 26 - By GJR",
       "name_en": "Language: Thai for the FC 26 patch - By GJR",
       "name_es": "Idioma: tailandés para el parche FC 26 - By GJR",
@@ -195,14 +195,14 @@
       "language": "th",
       "with": "gjr-fc26",
       "file": "Thai-Menu-FC26-GJR.zip",
-      "size": 3374852,
-      "unpacked": 4874471,
-      "sha256": "5b0eaa53c6370aaa7d255073ac53b4705ce8fa4da8bd9c4eff9268351c4cc20b",
+      "size": 3368661,
+      "unpacked": 4872951,
+      "sha256": "617bca7311b738055618923b9664c505e9b46feee6dc08316dec404cf2f7572a",
       "parts_trimmed": [
         {
-          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/thai-menu-v2/Thai-Menu-FC26-GJR.zip",
-          "size": 3374852,
-          "sha256": "5b0eaa53c6370aaa7d255073ac53b4705ce8fa4da8bd9c4eff9268351c4cc20b"
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/thai-menu-v3/Thai-Menu-FC26-GJR.zip",
+          "size": 3368661,
+          "sha256": "617bca7311b738055618923b9664c505e9b46feee6dc08316dec404cf2f7572a"
         }
       ],
       "group": "thai-menu",
@@ -236,16 +236,16 @@
       "variant_ar": "لباتش FC 26",
       "group_name_ar": "اللغة: التايلاندية",
       "group_desc_ar": "قوائم بالتايلاندية",
-      "changes_th": "แก้ชื่อทีมและตัวย่อทีมชาติที่ผิด แปลป้ายในหน้าสร้างนักเตะเพิ่ม",
-      "changes_en": "Fixes wrong team names and national team codes; more Create Player labels in Thai",
-      "changes_es": "Corrige nombres de equipos y siglas de selecciones; más textos de Crear jugador en tailandés",
-      "changes_pt": "Corrige nomes de times e siglas de seleções; mais textos de Criar jogador em tailandês",
-      "changes_id": "Memperbaiki nama tim dan singkatan tim nasional yang salah; lebih banyak label Buat Pemain dalam bahasa Thai",
-      "changes_vi": "Sửa tên đội và mã đội tuyển bị sai; thêm nhãn tiếng Thái ở phần Tạo cầu thủ",
-      "changes_fr": "Corrige des noms d’équipes et des sigles de sélections ; plus de textes de Créer un joueur en thaï",
-      "changes_tr": "Yanlış takım adları ve milli takım kısaltmaları düzeltildi; Oyuncu Oluştur’da daha çok Tayca etiket",
-      "changes_ru": "Исправлены неверные названия команд и коды сборных; больше надписей на тайском в создании игрока",
-      "changes_ar": "إصلاح أسماء فرق ورموز منتخبات خاطئة، والمزيد من النصوص التايلاندية في إنشاء لاعب"
+      "changes_th": "แก้เกมเด้งตอนเปิดกล่องข้อความและค้างตอนเริ่มโหมดอาชีพ · ชื่อประเทศ ลีก ทีม เป็นภาษาอังกฤษ · เซฟอาชีพที่ใช้ชื่อผู้จัดการไทยเริ่มต้นต้องเริ่มใหม่",
+      "changes_en": "Fixes the crash on opening the career inbox and the hang at career start · Country, league and team names are in English · A career saved with the default Thai manager name must be started again",
+      "changes_es": "Corrige el cierre al abrir la bandeja de la carrera y el bloqueo al empezarla · Nombres de países, ligas y equipos en inglés · Una carrera guardada con el nombre de mánager tailandés por defecto debe empezarse de nuevo",
+      "changes_pt": "Corrige o fechamento ao abrir a caixa de mensagens da carreira e o travamento no início · Nomes de países, ligas e times em inglês · Uma carreira salva com o nome padrão tailandês do técnico precisa ser recomeçada",
+      "changes_id": "Memperbaiki game tertutup saat membuka kotak pesan karier dan macet di awal karier · Nama negara, liga, dan tim dalam bahasa Inggris · Karier yang disimpan dengan nama manajer Thai bawaan harus dimulai lagi",
+      "changes_vi": "Sửa lỗi văng khi mở hộp thư sự nghiệp và treo khi bắt đầu sự nghiệp · Tên quốc gia, giải đấu, đội bằng tiếng Anh · Sự nghiệp đã lưu với tên HLV tiếng Thái mặc định phải làm lại từ đầu",
+      "changes_fr": "Corrige le plantage à l’ouverture de la messagerie de carrière et le blocage au début · Noms des pays, ligues et équipes en anglais · Une carrière enregistrée avec le nom d’entraîneur thaï par défaut doit être recommencée",
+      "changes_tr": "Kariyer gelen kutusu açılınca çökme ve kariyer başında donma düzeltildi · Ülke, lig ve takım adları İngilizce · Varsayılan Tayca menajer adıyla kaydedilen kariyer yeniden başlatılmalı",
+      "changes_ru": "Исправлены вылет при открытии почты карьеры и зависание в начале карьеры · Названия стран, лиг и команд на английском · Карьеру, сохранённую с тайским именем тренера по умолчанию, нужно начать заново",
+      "changes_ar": "إصلاح تعطّل اللعبة عند فتح بريد المسيرة وتجمّدها عند بدئها · أسماء الدول والدوريات والفرق بالإنجليزية · يجب بدء المسيرة المحفوظة باسم المدرب التايلاندي الافتراضي من جديد"
     },
     {
       "id": "indonesian-menu",
