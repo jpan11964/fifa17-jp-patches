@@ -249,7 +249,7 @@
     },
     {
       "id": "indonesian-menu",
-      "version": 1,
+      "version": 2,
       "name_th": "ภาษา: อินโดนีเซีย",
       "name_en": "Language: Indonesian",
       "name_es": "Idioma: indonesio",
@@ -272,14 +272,14 @@
       "desc_ar": "قوائم بالإندونيسية، للعب بدون باتش FC 26",
       "language": "id",
       "file": "Indonesian-Menu.zip",
-      "size": 3131323,
-      "unpacked": 4505324,
-      "sha256": "3378c198560a6f6dd77d1048e5de7f697aa6a08c9bef4b29b85477753ca5bc1e",
+      "size": 3131940,
+      "unpacked": 4505289,
+      "sha256": "63ecef4eff84e31862f1052b0906b3cc7e7e66135ee94f1ffd07560c5a5ae02a",
       "parts_trimmed": [
         {
-          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/indonesian-menu-v1/Indonesian-Menu.zip",
-          "size": 3131323,
-          "sha256": "3378c198560a6f6dd77d1048e5de7f697aa6a08c9bef4b29b85477753ca5bc1e"
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/indonesian-menu-v2/Indonesian-Menu.zip",
+          "size": 3131940,
+          "sha256": "63ecef4eff84e31862f1052b0906b3cc7e7e66135ee94f1ffd07560c5a5ae02a"
         }
       ],
       "group": "indonesian-menu",
@@ -312,11 +312,21 @@
       "group_desc_ru": "Меню на индонезийском",
       "variant_ar": "للعبة الأصلية",
       "group_name_ar": "اللغة: الإندونيسية",
-      "group_desc_ar": "قوائم بالإندونيسية"
+      "group_desc_ar": "قوائم بالإندونيسية",
+      "changes_th": "ชื่อประเทศ ลีก ทีม และรายการแข่งขันเป็นภาษาอังกฤษทั้งหมด",
+      "changes_en": "Country, league, team and competition names are all in English",
+      "changes_es": "Nombres de países, ligas, equipos y competiciones, todos en inglés",
+      "changes_pt": "Nomes de países, ligas, times e competições, todos em inglês",
+      "changes_id": "Nama negara, liga, tim, dan kompetisi semuanya dalam bahasa Inggris",
+      "changes_vi": "Tên quốc gia, giải đấu, đội và cúp đều bằng tiếng Anh",
+      "changes_fr": "Noms des pays, ligues, équipes et compétitions, tous en anglais",
+      "changes_tr": "Ülke, lig, takım ve turnuva adlarının tümü İngilizce",
+      "changes_ru": "Названия стран, лиг, команд и турниров — все на английском",
+      "changes_ar": "أسماء الدول والدوريات والفرق والبطولات كلها بالإنجليزية"
     },
     {
       "id": "indonesian-menu-fc26-gjr",
-      "version": 1,
+      "version": 2,
       "name_th": "ภาษา: อินโดนีเซีย สำหรับแพตช์ FC 26 - By GJR",
       "name_en": "Language: Indonesian for the FC 26 patch - By GJR",
       "name_es": "Idioma: indonesio para el parche FC 26 - By GJR",
@@ -340,14 +350,14 @@
       "language": "id",
       "with": "gjr-fc26",
       "file": "Indonesian-Menu-FC26-GJR.zip",
-      "size": 3160170,
-      "unpacked": 4566413,
-      "sha256": "7b84b6ca2279a1f7a51f3ac7918c433ebfd159e0b1cb4eae0d7ffb0af97bceee",
+      "size": 3159855,
+      "unpacked": 4566429,
+      "sha256": "1c8f5bcc39dafe7451859ed46777647a0e5e94962da90fd6adf6b1ca91431c80",
       "parts_trimmed": [
         {
-          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/indonesian-menu-v1/Indonesian-Menu-FC26-GJR.zip",
-          "size": 3160170,
-          "sha256": "7b84b6ca2279a1f7a51f3ac7918c433ebfd159e0b1cb4eae0d7ffb0af97bceee"
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/indonesian-menu-v2/Indonesian-Menu-FC26-GJR.zip",
+          "size": 3159855,
+          "sha256": "1c8f5bcc39dafe7451859ed46777647a0e5e94962da90fd6adf6b1ca91431c80"
         }
       ],
       "group": "indonesian-menu",
@@ -380,7 +390,17 @@
       "group_desc_ru": "Меню на индонезийском",
       "variant_ar": "لباتش FC 26",
       "group_name_ar": "اللغة: الإندونيسية",
-      "group_desc_ar": "قوائم بالإندونيسية"
+      "group_desc_ar": "قوائم بالإندونيسية",
+      "changes_th": "ชื่อประเทศ ลีก ทีม และรายการแข่งขันเป็นภาษาอังกฤษทั้งหมด",
+      "changes_en": "Country, league, team and competition names are all in English",
+      "changes_es": "Nombres de países, ligas, equipos y competiciones, todos en inglés",
+      "changes_pt": "Nomes de países, ligas, times e competições, todos em inglês",
+      "changes_id": "Nama negara, liga, tim, dan kompetisi semuanya dalam bahasa Inggris",
+      "changes_vi": "Tên quốc gia, giải đấu, đội và cúp đều bằng tiếng Anh",
+      "changes_fr": "Noms des pays, ligues, équipes et compétitions, tous en anglais",
+      "changes_tr": "Ülke, lig, takım ve turnuva adlarının tümü İngilizce",
+      "changes_ru": "Названия стран, лиг, команд и турниров — все на английском",
+      "changes_ar": "أسماء الدول والدوريات والفرق والبطولات كلها بالإنجليزية"
     },
     {
       "id": "original-spanish-menu",
