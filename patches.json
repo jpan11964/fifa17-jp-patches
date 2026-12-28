@@ -508,31 +508,6 @@
       "sha256": "ca9540b2bedf025e4b0f85b3988d07ff9cf1461c71412f66e0e108a46310c36e"
     },
     {
-      "id": "original-arabic-voice",
-      "version": 1,
-      "name_th": "Original Arabic Voice",
-      "name_en": "Original Arabic Voice",
-      "desc_th": "เสียงพากย์ภาษาอาหรับเดิมของเกม · ในแอป: ตั้งค่า > เกม > ภาษาพากย์ > العربية",
-      "desc_en": "The game's original Arabic commentary · In the app: Settings > Game > Commentary language > العربية",
-      "desc_es": "Comentarios originales del juego en árabe",
-      "desc_pt": "Narração original do jogo em árabe",
-      "desc_id": "Komentar asli bahasa Arab dari game",
-      "desc_vi": "Bình luận tiếng Ả Rập gốc của game",
-      "desc_fr": "Commentaires arabes d'origine du jeu",
-      "desc_tr": "Oyunun özgün Arapça anlatımı",
-      "desc_ru": "Оригинальные арабские комментарии игры",
-      "desc_ar": "التعليق الأصلي للعبة بالعربية",
-      "voices": [
-        "ara_sa"
-      ],
-      "game": "br",
-      "file": "Original-Arabic-Voice.zip",
-      "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/patches-v1/Original-Arabic-Voice.zip",
-      "size": 334668391,
-      "unpacked": 320882801,
-      "sha256": "5423914f1634793f61ff458e401feb804e8db3d45fd54d3e492831d1b0fc0c4c"
-    },
-    {
       "id": "arabic-menu",
       "version": 1,
       "name_th": "ภาษา: อาหรับ",
@@ -597,7 +572,44 @@
       "group_desc_ru": "Меню на арабском",
       "variant_ar": "للعبة الأصلية",
       "group_name_ar": "اللغة: العربية",
-      "group_desc_ar": "قوائم بالعربية"
+      "group_desc_ar": "قوائم بالعربية",
+      "with_voice": {
+        "version": 2,
+        "voices": [
+          "ara_sa"
+        ],
+        "file": "Arabic-Menu-Voice.zip",
+        "size": 323766952,
+        "unpacked": 328871061,
+        "sha256": "55d145b069c7b112ef870707e5e842d2f1f873a90b185beeabaa8547a6bbf45e",
+        "parts_trimmed": [
+          {
+            "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/arabic-menu-v1/Arabic-Menu-Voice.zip",
+            "size": 323766952,
+            "sha256": "55d145b069c7b112ef870707e5e842d2f1f873a90b185beeabaa8547a6bbf45e"
+          }
+        ],
+        "group_desc_th": "เมนูและเสียงพากย์ภาษาอาหรับเดิมของเกม",
+        "group_desc_en": "Arabic menus and the game's original Arabic commentary",
+        "group_desc_es": "Menús en árabe y comentarios originales del juego en árabe",
+        "group_desc_pt": "Menus em árabe e narração original do jogo em árabe",
+        "group_desc_id": "Menu bahasa Arab dan komentar asli bahasa Arab dari game",
+        "group_desc_vi": "Menu tiếng Ả Rập và bình luận tiếng Ả Rập gốc của game",
+        "group_desc_fr": "Menus en arabe et commentaires arabes d'origine du jeu",
+        "group_desc_tr": "Arapça menüler ve oyunun özgün Arapça anlatımı",
+        "group_desc_ru": "Меню на арабском и оригинальные арабские комментарии игры",
+        "group_desc_ar": "قوائم بالعربية والتعليق العربي الأصلي للعبة",
+        "changes_th": "เพิ่มเสียงพากย์อาหรับเดิมของเกม",
+        "changes_en": "Adds the game's original Arabic commentary",
+        "changes_es": "Añade los comentarios originales en árabe del juego",
+        "changes_pt": "Adiciona a narração original em árabe do jogo",
+        "changes_id": "Menambahkan komentar asli berbahasa Arab dari game",
+        "changes_vi": "Thêm bình luận tiếng Ả Rập gốc của game",
+        "changes_fr": "Ajoute les commentaires arabes d'origine du jeu",
+        "changes_tr": "Oyunun özgün Arapça anlatımı eklendi",
+        "changes_ru": "Добавлены оригинальные арабские комментарии игры",
+        "changes_ar": "تمت إضافة التعليق العربي الأصلي للعبة"
+      }
     },
     {
       "id": "arabic-menu-fc26-gjr",
@@ -665,7 +677,44 @@
       "group_desc_ru": "Меню на арабском",
       "variant_ar": "لباتش FC 26",
       "group_name_ar": "اللغة: العربية",
-      "group_desc_ar": "قوائم بالعربية"
+      "group_desc_ar": "قوائم بالعربية",
+      "with_voice": {
+        "version": 2,
+        "voices": [
+          "ara_sa"
+        ],
+        "file": "Arabic-Menu-FC26-GJR-Voice.zip",
+        "size": 323869270,
+        "unpacked": 329076577,
+        "sha256": "7c31b95b3524ab159c4231cf441f1616f24526f99b9be6a7f89c86c4cfedcbc3",
+        "parts_trimmed": [
+          {
+            "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/arabic-menu-v1/Arabic-Menu-FC26-GJR-Voice.zip",
+            "size": 323869270,
+            "sha256": "7c31b95b3524ab159c4231cf441f1616f24526f99b9be6a7f89c86c4cfedcbc3"
+          }
+        ],
+        "group_desc_th": "เมนูและเสียงพากย์ภาษาอาหรับเดิมของเกม",
+        "group_desc_en": "Arabic menus and the game's original Arabic commentary",
+        "group_desc_es": "Menús en árabe y comentarios originales del juego en árabe",
+        "group_desc_pt": "Menus em árabe e narração original do jogo em árabe",
+        "group_desc_id": "Menu bahasa Arab dan komentar asli bahasa Arab dari game",
+        "group_desc_vi": "Menu tiếng Ả Rập và bình luận tiếng Ả Rập gốc của game",
+        "group_desc_fr": "Menus en arabe et commentaires arabes d'origine du jeu",
+        "group_desc_tr": "Arapça menüler ve oyunun özgün Arapça anlatımı",
+        "group_desc_ru": "Меню на арабском и оригинальные арабские комментарии игры",
+        "group_desc_ar": "قوائم بالعربية والتعليق العربي الأصلي للعبة",
+        "changes_th": "เพิ่มเสียงพากย์อาหรับเดิมของเกม",
+        "changes_en": "Adds the game's original Arabic commentary",
+        "changes_es": "Añade los comentarios originales en árabe del juego",
+        "changes_pt": "Adiciona a narração original em árabe do jogo",
+        "changes_id": "Menambahkan komentar asli berbahasa Arab dari game",
+        "changes_vi": "Thêm bình luận tiếng Ả Rập gốc của game",
+        "changes_fr": "Ajoute les commentaires arabes d'origine du jeu",
+        "changes_tr": "Oyunun özgün Arapça anlatımı eklendi",
+        "changes_ru": "Добавлены оригинальные арабские комментарии игры",
+        "changes_ar": "تمت إضافة التعليق العربي الأصلي للعبة"
+      }
     }
   ]
 }
