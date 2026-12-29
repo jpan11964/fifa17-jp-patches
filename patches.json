@@ -93,6 +93,80 @@
       "version_name": "v1"
     },
     {
+      "id": "gjr-players-2627",
+      "version": 1,
+      "name_th": "นักเตะ 26/27 - GJR Patch x Coisas de Android",
+      "name_en": "Players 26/27 - GJR Patch x Coisas de Android",
+      "name_es": "Jugadores 26/27 - GJR Patch x Coisas de Android",
+      "name_pt": "Jogadores 26/27 - GJR Patch x Coisas de Android",
+      "name_id": "Pemain 26/27 - GJR Patch x Coisas de Android",
+      "name_vi": "Cầu thủ 26/27 - GJR Patch x Coisas de Android",
+      "name_fr": "Joueurs 26/27 - GJR Patch x Coisas de Android",
+      "name_tr": "Oyuncular 26/27 - GJR Patch x Coisas de Android",
+      "name_ru": "Игроки 26/27 - GJR Patch x Coisas de Android",
+      "name_ar": "لاعبو 26/27 - GJR Patch x Coisas de Android",
+      "desc_th": "นักเตะ ทีม ชุดแข่ง รองเท้า ลูกบอล และสนาม ฤดูกาล 26/27 โดย GJR Patch, Coisas de Android และ Mundo Droid",
+      "desc_en": "26/27 players, teams, kits, boots, balls and stadiums, by GJR Patch, Coisas de Android and Mundo Droid",
+      "desc_es": "Jugadores, equipos, uniformes, botas, balones y estadios 26/27, por GJR Patch, Coisas de Android y Mundo Droid",
+      "desc_pt": "Jogadores, times, uniformes, chuteiras, bolas e estádios 26/27, por GJR Patch, Coisas de Android e Mundo Droid",
+      "desc_id": "Pemain, tim, seragam, sepatu, bola, dan stadion 26/27, oleh GJR Patch, Coisas de Android, dan Mundo Droid",
+      "desc_vi": "Cầu thủ, đội bóng, áo đấu, giày, bóng và sân 26/27, bởi GJR Patch, Coisas de Android và Mundo Droid",
+      "desc_fr": "Joueurs, équipes, maillots, chaussures, ballons et stades 26/27, par GJR Patch, Coisas de Android et Mundo Droid",
+      "desc_tr": "26/27 oyuncular, takımlar, formalar, kramponlar, toplar ve stadyumlar; GJR Patch, Coisas de Android ve Mundo Droid",
+      "desc_ru": "Игроки, команды, формы, бутсы, мячи и стадионы 26/27, авторы GJR Patch, Coisas de Android и Mundo Droid",
+      "desc_ar": "لاعبو وفرق وأطقم وأحذية وكرات وملاعب 26/27، من GJR Patch و Coisas de Android و Mundo Droid",
+      "players": "26/27",
+      "file": "Players-2627.zip",
+      "size": 9585930052,
+      "unpacked": 9872267957,
+      "sha256": "3cf0d4bc32c3e146b3514684d72f856d207e3efc18aa311a4f7f4392da5f0698",
+      "parts_set": [
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-players-2627-v1/Players-2627.zip.001",
+          "size": 1992294400,
+          "sha256": "afe7b8ba3c207c7c26b54e5b348a2638f646918f4e426ff1b1c52590de82d1e8"
+        },
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-players-2627-v1/Players-2627.zip.002",
+          "size": 1992294400,
+          "sha256": "61ae51ef3ad0222b3ebae21d31c003074bf9eb2525663871bf597afffe0892ae"
+        },
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-players-2627-v1/Players-2627.zip.003",
+          "size": 1992294400,
+          "sha256": "b036332762641f2816bdfeb2e9bfb0bdb1b36890231c6ae41e227392575d1939"
+        },
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-players-2627-v1/Players-2627.zip.004",
+          "size": 1992294400,
+          "sha256": "02e8a25983cae98786f8c92788aa2a772e4c76062f18da813eca850f21a7f59e"
+        },
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-players-2627-v1/Players-2627.zip.005",
+          "size": 1616752452,
+          "sha256": "b04fdc03b010218b12a53ba780bc40fd0633621690a413d6726d572bf7cea063"
+        }
+      ]
+    },
+    {
+      "id": "gjr-ui-fc26",
+      "version": 1,
+      "name_th": "UI FC 26 - GJR Patch",
+      "name_en": "UI FC 26 - GJR Patch",
+      "ui": "FC 26",
+      "file": "UI-FC26.zip",
+      "size": 26556587,
+      "unpacked": 37480827,
+      "sha256": "4975cb9f51d7f6d95579eb27744317b73f97f53bec9eeade24a72e5b07535605",
+      "parts_set": [
+        {
+          "url": "https://github.com/jpan11964/fifa17-jp-patches/releases/download/gjr-players-2627-v1/UI-FC26.zip",
+          "size": 26556587,
+          "sha256": "4975cb9f51d7f6d95579eb27744317b73f97f53bec9eeade24a72e5b07535605"
+        }
+      ]
+    },
+    {
       "id": "thai-menu",
       "version": 4,
       "name_th": "ภาษา: ไทย",
@@ -245,7 +319,8 @@
       "changes_fr": "Corrige 60 textes des menus qui affichaient JP Games par erreur",
       "changes_tr": "Menülerde yanlışlıkla JP Games yazan 60 metin düzeltildi",
       "changes_ru": "Исправлены 60 строк меню, где по ошибке было написано JP Games",
-      "changes_ar": "إصلاح 60 نصًا في القوائم كان يظهر فيها JP Games بالخطأ"
+      "changes_ar": "إصلاح 60 نصًا في القوائم كان يظهر فيها JP Games بالخطأ",
+      "with_any": "gjr-fc26,gjr-players-2627"
     },
     {
       "id": "indonesian-menu",
@@ -400,7 +475,8 @@
       "changes_fr": "Corrige 60 textes des menus qui affichaient JP Games par erreur · Carrière : mots de CENTRAL et ADVANCE corrigés",
       "changes_tr": "Menülerde yanlışlıkla JP Games yazan 60 metin düzeltildi · Kariyer: CENTRAL ve ADVANCE sözcükleri düzeltildi",
       "changes_ru": "Исправлены 60 строк меню, где по ошибке было написано JP Games · Карьера: исправлены слова для CENTRAL и ADVANCE",
-      "changes_ar": "إصلاح 60 نصًا في القوائم كان يظهر فيها JP Games بالخطأ · المسيرة: تصحيح كلمتي CENTRAL و ADVANCE"
+      "changes_ar": "إصلاح 60 نصًا في القوائم كان يظهر فيها JP Games بالخطأ · المسيرة: تصحيح كلمتي CENTRAL و ADVANCE",
+      "with_any": "gjr-fc26,gjr-players-2627"
     },
     {
       "id": "original-spanish-menu",
@@ -714,7 +790,8 @@
         "changes_tr": "Oyunun özgün Arapça anlatımı eklendi",
         "changes_ru": "Добавлены оригинальные арабские комментарии игры",
         "changes_ar": "تمت إضافة التعليق العربي الأصلي للعبة"
-      }
+      },
+      "with_any": "gjr-fc26,gjr-players-2627"
     }
   ]
 }
